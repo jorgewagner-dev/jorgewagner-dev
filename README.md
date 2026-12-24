@@ -1,3 +1,5 @@
+<img src="assets/banner-maos-github.gif" width="100%" alt="Duas mãos feitas de pontos quase se tocando através de uma janela de programa">
+
 # Olá, eu sou o Jorge Wagner 
 
 **Analista de Sistemas** em Jandira/SP. Construo **sites e sistemas para empresas** — sites que levam o cliente direto para o WhatsApp e sistemas que organizam a rotina do negócio.
@@ -8,7 +10,30 @@ Estou aberto a oportunidades como **Analista de Sistemas, Desenvolvedor ou Supor
 
 ## 🛠️ Stack
 
-`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `SQL Server` `Cloudflare` `Git` `IA aplicada`
+<p>
+  <img src="assets/icones/ts.svg" width="44" height="44" alt="TypeScript" title="TypeScript">
+  <img src="assets/icones/js.svg" width="44" height="44" alt="JavaScript" title="JavaScript">
+  <img src="assets/icones/react.svg" width="44" height="44" alt="React" title="React">
+  <img src="assets/icones/nextjs.svg" width="44" height="44" alt="Next.js" title="Next.js">
+  <img src="assets/icones/tailwind.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icones/nodejs.svg" width="44" height="44" alt="Node.js" title="Node.js">
+  <img src="assets/icones/vite.svg" width="44" height="44" alt="Vite" title="Vite">
+  <img src="assets/icones/supabase.svg" width="44" height="44" alt="Supabase" title="Supabase">
+  <img src="assets/icones/postgres.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/icones/cloudflare.svg" width="44" height="44" alt="Cloudflare" title="Cloudflare">
+  <img src="assets/icones/powershell.svg" width="44" height="44" alt="PowerShell" title="PowerShell">
+  <img src="assets/icones/git.svg" width="44" height="44" alt="Git" title="Git">
+  <img src="assets/icones/github.svg" width="44" height="44" alt="GitHub" title="GitHub">
+</p>
+
+Também trabalho com **SQL Server** e **IA aplicada**.
+
+## 📊 Atividade
+
+<p>
+  <img src="assets/commits.svg" width="410" alt="Gráfico de barras: 320 commits em 2026. jun 69, jul 70, ago 59, set 52, out 10, nov 28, dez 32">
+  <img src="assets/linguagens.svg" width="410" alt="Gráfico de barras das linguagens: TypeScript 53,5%, PowerShell 32,1%, HTML 4,5%, JavaScript 4,3%, SQL (PostgreSQL) 3,1%, CSS 2,0%">
+</p>
 
 ## 🚀 Projetos em destaque
 
