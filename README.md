@@ -31,8 +31,8 @@ Também trabalho com **SQL Server** e **IA aplicada**.
 ## 📊 Atividade
 
 <p>
-  <img src="assets/commits.svg" width="410" alt="Gráfico de barras: 320 commits em 2026. jun 69, jul 70, ago 59, set 52, out 10, nov 28, dez 32">
-  <img src="assets/linguagens.svg" width="410" alt="Gráfico de barras das linguagens: TypeScript 53,5%, PowerShell 32,1%, HTML 4,5%, JavaScript 4,3%, SQL (PostgreSQL) 3,1%, CSS 2,0%">
+  <img src="assets/contribuicoes.svg" width="410" alt="Gráfico de barras: 659 contribuições em 2026. jun 71, jul 115, ago 59, set 130, out 159, nov 72, dez 53">
+  <img src="assets/linguagens.svg" width="410" alt="Gráfico de barras das linguagens na conta pessoal: TypeScript 53,5%, PowerShell 32,1%, HTML 4,5%, JavaScript 4,3%, SQL (PostgreSQL) 3,1%, CSS 2,0%">
 </p>
 
 ## 🚀 Projetos em destaque
