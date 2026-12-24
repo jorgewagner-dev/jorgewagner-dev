@@ -1,4 +1,4 @@
-# Olá, eu sou o Jorge Wagner 👋
+# Olá, eu sou o Jorge Wagner 
 
 **Analista de Sistemas** em Jandira/SP. Construo **sites e sistemas para empresas** — sites que levam o cliente direto para o WhatsApp e sistemas que organizam a rotina do negócio.
 
