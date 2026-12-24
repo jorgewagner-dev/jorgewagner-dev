@@ -12,7 +12,7 @@ Estou aberto a oportunidades como **Analista de Sistemas, Desenvolvedor ou Supor
 
 ## 🚀 Projetos em destaque
 
-- **[Cashly](https://cashly.app.br)** — produto próprio em produção: finanças pessoais com metas, investimentos, alertas e lançamento de gastos por mensagem com IA. React, TanStack Start, Supabase e Cloudflare.
+- **[Cashly](https://cashly.app.br)** — produto próprio em produção: finanças pessoais com metas, investimentos, alertas e lançamento de gastos por mensagem com IA. React, TanStack Start, Supabase e Cloudflare. [Ver detalhes e prints](https://github.com/jorgewagner-dev/cashly-vitrine).
 - **Sistema de ordens de serviço (SP Empilhadeira)** — sistema de gestão vendido e em uso diário pelo cliente: ordens de serviço, clientes, equipamentos, estoque, assinatura no celular e PDF.
 - **Sites para empresas** — 3 sites de clientes publicados, com contato direto por WhatsApp e SEO local.
 - **[Monitor PC](https://github.com/jorgewagner-dev/monitor-pc)** — painel para Windows que acompanha CPU, RAM, disco, placa de vídeo e rede em tempo real, com perfis Gamer e Profissional.
